@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Finance Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+</head>
+
+<body>
+
+<h1>Finance Tracker</h1>
+
+<div class="card">
+
+<select id="type">
+<option>Income</option>
+<option>Expense</option>
+</select>
+
+<input id="category" placeholder="Category">
+
+<input id="amount" placeholder="Amount">
+
+<input id="date" type="date">
+
+<button onclick="addTransaction()">Add</button>
+
+</div>
+
+<h2 id="savingsRate"></h2>
+
+<h2 id="prediction"></h2>
+
+<canvas id="expenseChart"></canvas>
+
+<h2>Monthly Spending</h2>
+<canvas id="monthlyChart"></canvas>
+
+<h2>Category Expense</h2>
+<canvas id="categoryChart"></canvas>
+
+<script src="script.js"></script>
+<div class="summary">
+
+<div class="box">
+<h3>Total Income</h3>
+<p id="totalIncome">0</p>
+</div>
+
+<div class="box">
+<h3>Total Expense</h3>
+<p id="totalExpense">0</p>
+</div>
+
+<div class="box">
+<h3>Balance</h3>
+<p id="balance">0</p>
+</div>
+
+</div>
+<button onclick="downloadReport()">Download Expense Report</button>
+
+</body>
+
+</html>
